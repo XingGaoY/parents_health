@@ -1,0 +1,79 @@
+project:
+  name: 脑膜瘤术后运动恢复管理
+  purpose:
+    - 术后恢复记录
+    - 运动计划管理
+    - 红旗症状识别
+    - 随访提醒
+    - 遗传风险管理
+
+patient_profile:
+  name: 吴启津
+  age: 58
+  sex: 男
+  body_metrics:
+    latest_weight_kg: 81.6
+    latest_weight_date: 2026-03-09
+    latest_waist_cm: 98
+    latest_waist_date: 2026-03-09
+    weight_history:
+      - date: 2026-03-09
+        weight_kg: 81.6
+    waist_history:
+      - date: 2026-03-09
+        waist_cm: 98
+
+medical_context:
+  diagnosis: 血管瘤型脑膜瘤
+  who_grade: 1
+  surgery_status: 切除非常干净
+  postop_time: 约3个月
+  ki67_percent: 10
+  anti_seizure_drug: 已停
+  neuro_nutrition_drug: 预计1个月后停
+
+genetics:
+  chr1p: 缺失
+  chr10: 未见缺失
+  mgmt_methylation: false
+  mgmt_percent: 2.00
+  tmb: 0.55
+  msi: MSS
+  pole_variant: p.C727Y_VUS
+  germline_mutyh: p.R5*_pathogenic_heterozygous
+
+interpretation:
+  favorable:
+    - TERT未见突变
+    - CDKN2A/B未见纯合缺失
+    - 未见明确靶向驱动变异
+  caution:
+    - 1p缺失提示复发风险偏高
+    - Ki67约10%提示增殖活性偏高
+  not_supporting_now:
+    - 免疫治疗单药获益信号弱
+    - MGMT未甲基化不构成当前积极治疗提示
+
+exercise_recovery:
+  current_assessment: 可考虑逐步恢复锻炼
+  principles:
+    - 低强度起步
+    - 优先低冲击有氧
+    - 力量先技术后负重
+    - 避免屏气
+    - 避免接触对抗
+    - 每周总量增幅不超过15%
+  stop_flags:
+    - 新发或加重头痛
+    - 恶心呕吐
+    - 发作或疑似发作
+    - 肢体无力麻木
+    - 语言异常
+    - 视力变化
+    - 平衡明显变差
+
+long_term_management:
+  need_mri_followup: true
+  need_colonoscopy_management: true
+  need_genetic_counseling: true
+  need_family_screening_discussion: true
